@@ -32,7 +32,6 @@ Need a step-by-step walkthrough? Watch the full guide on [YouTube](https://m.you
 
 ## 🛠️ Tech Stack
 
-- **Infrastructure & Edge Routing:** Cloudflare Workers
 - **Frontend:** HTML, CSS, JavaScript
 
 ---
