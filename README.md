@@ -22,7 +22,7 @@
 ## 🚀 How to Use NaMehost
 
 1. Prepare your static website folder (`index.html`, stylesheets, and scripts).
-2. Go to [NaMehost](https://namehost.namehostingweb.workers.dev/).
+2. Go to [NaMehost](https://namehost.bolt.host).
 3. Upload your files and publish your site.
 4. Share your live link anywhere!
 
