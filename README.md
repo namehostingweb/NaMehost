@@ -1,6 +1,6 @@
 # NaMehost — Instant Static Web Hosting
 
-**NaMehost** is a fast, lightweight static web hosting platform built on Cloudflare Workers that lets anyone publish HTML, CSS, and JavaScript websites online in seconds.
+**NaMehost** is a fast, lightweight static web hosting platform built on Bolt.new that lets anyone publish HTML, CSS, and JavaScript websites online in seconds.
 
 🌐 **Live Site:** [namehost](https://namehost.bolt.host)   
 
@@ -13,7 +13,7 @@
 ## ✨ Features
 
 - **Instant Deployment:** Upload your static files (`HTML`, `CSS`, `JS`) and get a live URL right away.
-- **Global Edge Speed:** Powered by Cloudflare Workers for fast loading times worldwide.
+- **Global Edge Speed:** Powered by Bolt.new for fast loading times worldwide.
 - **Zero Server Setup:** No complicated configuration, build pipelines, or backend management required.
 - **Beginner Friendly:** Built for students, indie developers, and quick web projects.
 
